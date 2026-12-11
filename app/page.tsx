@@ -23,9 +23,9 @@ export default function Home() {
         </Link>
         <div className="nav-links">
           <a href="#work">Work</a>
-          <a href="#about">About</a>
+          <Link href="/about">About</Link>
           <a className="contact-link" href="mailto:rajagopalan.shwethaa@gmail.com">
-            Let&apos;s talk <Arrow diagonal />
+            Get in touch <Arrow diagonal />
           </a>
         </div>
       </nav>
@@ -107,23 +107,14 @@ export default function Home() {
             engineering.
           </h2>
           <p>
-            I&apos;m a software engineer with 4+ years of experience building
-            scalable full-stack applications, backend services, data workflows,
-            and LLM-integrated capabilities. I work across Java and Spring
-            Boot, React and TypeScript, Python, event-driven systems, and cloud
-            data platforms.
+            Software engineer with 4+ years building full-stack applications,
+            backend services, data workflows, and LLM-integrated capabilities.
+            Currently at JPMorgan Chase, working across Java, React, Python,
+            Databricks, and cloud platforms.
           </p>
-          <p>
-            At JPMorgan Chase, I build Java microservices, Databricks data
-            workflows, and React interfaces for financial teams. Before that
-            at Wells Fargo, I worked on lending and collateral platforms,
-            event-driven integrations, GraphQL APIs, and LLM-powered document
-            workflows. I&apos;m especially interested in agentic AI and
-            dependable workflows that make complex work simpler.
-          </p>
-          <a href="mailto:rajagopalan.shwethaa@gmail.com">
-            More about me <Arrow />
-          </a>
+          <Link href="/about">
+            About &amp; experience <Arrow />
+          </Link>
         </div>
       </section>
 
@@ -135,14 +126,8 @@ export default function Home() {
               Get in touch
             </p>
             <h2>
-              Let&apos;s make
-              <br />
-              something <em>matter.</em>
+              Get in touch
             </h2>
-            <p className="contact-note">
-              Have a thoughtful project or an interesting problem to solve?
-              I&apos;d love to hear about it.
-            </p>
           </div>
           <div className="contact-options">
             <a
@@ -169,6 +154,13 @@ export default function Home() {
                 rel="noreferrer"
               >
                 GitHub <Arrow diagonal />
+              </a>
+              <a
+                href="https://medium.com/@shwethaarajagopalan"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Medium <Arrow diagonal />
               </a>
             </div>
           </div>

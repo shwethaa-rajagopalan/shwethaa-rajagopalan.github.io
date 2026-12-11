@@ -12,8 +12,9 @@ npm run dev
 ## Add or edit projects
 
 Add project details in `app/projects.ts`. Each project gets a static detail page
-at `/projects/<slug>`. Update the homepage sections, contact details, and social
-links in `app/page.tsx` to match your profile.
+at `/projects/<slug>`. The `/about` page contains resume information including
+experience, skills, certifications, and education. Update the profile and
+contact details in `app/page.tsx` and `app/about/page.tsx` as needed.
 
 ## Deploy
 
