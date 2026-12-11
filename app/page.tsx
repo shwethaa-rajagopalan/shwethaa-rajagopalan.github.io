@@ -128,21 +128,54 @@ export default function Home() {
       </section>
 
       <footer className="footer shell">
-        <p>Have a project in mind?</p>
-        <a href="mailto:rajagopalan.shwethaa@gmail.com">
-          rajagopalan.shwethaa@gmail.com
-        </a>
+        <div className="contact-panel">
+          <div className="contact-intro">
+            <p className="contact-eyebrow">
+              <span className="status-dot" />
+              Get in touch
+            </p>
+            <h2>
+              Let&apos;s make
+              <br />
+              something <em>matter.</em>
+            </h2>
+            <p className="contact-note">
+              Have a thoughtful project or an interesting problem to solve?
+              I&apos;d love to hear about it.
+            </p>
+          </div>
+          <div className="contact-options">
+            <a
+              className="contact-email"
+              href="mailto:rajagopalan.shwethaa@gmail.com"
+            >
+              <span>
+                <small>EMAIL ME</small>
+                rajagopalan.shwethaa@gmail.com
+              </span>
+              <Arrow diagonal />
+            </a>
+            <div className="social-links" aria-label="Social profiles">
+              <a
+                href="https://www.linkedin.com/in/shwethaarajagopalan/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                LinkedIn <Arrow diagonal />
+              </a>
+              <a
+                href="https://github.com/shwethaa-rajagopalan"
+                target="_blank"
+                rel="noreferrer"
+              >
+                GitHub <Arrow diagonal />
+              </a>
+            </div>
+          </div>
+        </div>
         <div className="footer-bottom">
           <span>© 2026 Shwethaa Rajagopalan</span>
-          <div>
-            <a
-              href="https://github.com/shwethaa-rajagopalan"
-              target="_blank"
-              rel="noreferrer"
-            >
-              GitHub
-            </a>
-          </div>
+          <span>Built with care.</span>
         </div>
       </footer>
     </main>
