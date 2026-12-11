@@ -399,9 +399,10 @@ a {
 
 .footer > a {
   font-family: Georgia, serif;
-  font-size: clamp(38px, 5vw, 72px);
+  font-size: clamp(26px, 4.2vw, 60px);
   letter-spacing: -0.05em;
   border-bottom: 2px solid var(--ink);
+  overflow-wrap: anywhere;
 }
 
 .footer-bottom {
@@ -684,7 +685,7 @@ a {
   }
 
   .footer > a {
-    font-size: 36px;
+    font-size: clamp(24px, 7vw, 32px);
   }
 
   .case-header {

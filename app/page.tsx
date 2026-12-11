@@ -19,12 +19,12 @@ export default function Home() {
     <main>
       <nav className="nav shell" aria-label="Main navigation">
         <Link className="wordmark" href="/" aria-label="Home">
-          Y<span>N</span>
+          S<span>R</span>
         </Link>
         <div className="nav-links">
           <a href="#work">Work</a>
           <a href="#about">About</a>
-          <a className="contact-link" href="mailto:hello@example.com">
+          <a className="contact-link" href="mailto:rajagopalan.shwethaa@gmail.com">
             Let&apos;s talk <Arrow diagonal />
           </a>
         </div>
@@ -33,17 +33,17 @@ export default function Home() {
       <section className="hero shell">
         <div className="hero-kicker">
           <span className="status-dot" />
-          Independent designer &amp; developer
+          Software engineer · Full-stack &amp; AI
         </div>
         <h1>
-          I build digital
+          I build useful
           <br />
-          <em>experiences</em> with purpose.
+          <em>software</em> with purpose.
         </h1>
         <div className="hero-bottom">
           <p>
-            I turn complex ideas into thoughtful products through design,
-            code, and close attention to the details.
+            Full-stack applications, scalable backend systems, and AI-powered
+            workflows built for real-world problems.
           </p>
           <a className="circle-link" href="#work" aria-label="View selected work">
             <span>View work</span>
@@ -102,15 +102,26 @@ export default function Home() {
         <p className="about-label">About me</p>
         <div className="about-copy">
           <h2>
-            Curious by nature,
+            Thoughtful
             <br />
-            precise by practice.
+            engineering.
           </h2>
           <p>
-            I&apos;m a multidisciplinary designer and developer focused on
-            creating products that feel clear, useful, and genuinely human.
+            I&apos;m a software engineer with 4+ years of experience building
+            scalable full-stack applications, backend services, data workflows,
+            and LLM-integrated capabilities. I work across Java and Spring
+            Boot, React and TypeScript, Python, event-driven systems, and cloud
+            data platforms.
           </p>
-          <a href="mailto:hello@example.com">
+          <p>
+            At JPMorgan Chase, I build Java microservices, Databricks data
+            workflows, and React interfaces for financial teams. Before that
+            at Wells Fargo, I worked on lending and collateral platforms,
+            event-driven integrations, GraphQL APIs, and LLM-powered document
+            workflows. I&apos;m especially interested in agentic AI and
+            dependable workflows that make complex work simpler.
+          </p>
+          <a href="mailto:rajagopalan.shwethaa@gmail.com">
             More about me <Arrow />
           </a>
         </div>
@@ -118,12 +129,19 @@ export default function Home() {
 
       <footer className="footer shell">
         <p>Have a project in mind?</p>
-        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="mailto:rajagopalan.shwethaa@gmail.com">
+          rajagopalan.shwethaa@gmail.com
+        </a>
         <div className="footer-bottom">
-          <span>© 2026 Your Name</span>
+          <span>© 2026 Shwethaa Rajagopalan</span>
           <div>
-            <a href="#">LinkedIn</a>
-            <a href="#">GitHub</a>
+            <a
+              href="https://github.com/shwethaa-rajagopalan"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub
+            </a>
           </div>
         </div>
       </footer>

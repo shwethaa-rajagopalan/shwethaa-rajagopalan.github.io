@@ -23,7 +23,7 @@ export default async function ProjectPage({
     <main className="detail-page">
       <nav className="nav shell" aria-label="Main navigation">
         <Link className="wordmark" href="/" aria-label="Home">
-          Y<span>N</span>
+          S<span>R</span>
         </Link>
         <Link className="back-link" href="/#work">
           <span>←</span> All work
