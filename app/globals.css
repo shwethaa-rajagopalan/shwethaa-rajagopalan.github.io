@@ -20,6 +20,7 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
 }
 
 a {
@@ -82,8 +83,8 @@ a {
 }
 
 .hero {
-  min-height: 650px;
-  padding: 82px 0 58px;
+  min-height: 560px;
+  padding: 60px 0 46px;
   display: flex;
   flex-direction: column;
 }
@@ -110,8 +111,8 @@ a {
   margin: auto 0 58px;
   max-width: 1120px;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(68px, 7.6vw, 118px);
-  line-height: 0.83;
+  font-size: clamp(60px, 6.5vw, 96px);
+  line-height: 0.88;
   letter-spacing: -0.07em;
   font-weight: 400;
 }
@@ -131,7 +132,7 @@ a {
   max-width: 440px;
   margin: 0 0 5px 41%;
   font-family: Georgia, serif;
-  font-size: 19px;
+  font-size: 21px;
   line-height: 1.45;
 }
 
@@ -162,14 +163,14 @@ a {
 }
 
 .work {
-  padding: 84px 0 130px;
+  padding: 58px 0 82px;
   border-top: 1px solid var(--line);
 }
 
 .section-heading {
   display: flex;
   justify-content: space-between;
-  margin-bottom: 34px;
+  margin-bottom: 24px;
   font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.12em;
@@ -191,7 +192,7 @@ a {
 }
 
 .project-preview {
-  height: 470px;
+  height: 400px;
   position: relative;
   overflow: hidden;
   display: grid;
@@ -330,7 +331,7 @@ a {
 .project-meta p {
   margin: 5px 0 0;
   max-width: 250px;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.45;
   color: #66645e;
 }
@@ -341,11 +342,11 @@ a {
 }
 
 .about {
-  min-height: 510px;
+  min-height: 420px;
   border-top: 1px solid var(--line);
   display: grid;
   grid-template-columns: 1fr 2fr;
-  padding-top: 70px;
+  padding-top: 50px;
 }
 
 .about-label {
@@ -357,9 +358,9 @@ a {
 }
 
 .about-copy h2 {
-  margin: 0 0 42px;
+  margin: 0 0 28px;
   font-family: Georgia, serif;
-  font-size: clamp(48px, 5.5vw, 76px);
+  font-size: clamp(42px, 4.6vw, 64px);
   line-height: 0.95;
   letter-spacing: -0.055em;
   font-weight: 400;
@@ -368,7 +369,7 @@ a {
 .about-copy p {
   max-width: 500px;
   margin: 0 0 28px;
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.55;
 }
 
@@ -384,16 +385,16 @@ a {
 
 .footer {
   border-top: 1px solid var(--line);
-  padding-top: 76px;
+  padding-top: 54px;
 }
 
 .contact-panel {
-  min-height: 340px;
+  min-height: 260px;
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
   gap: 48px;
   align-items: center;
-  padding-bottom: 78px;
+  padding-bottom: 54px;
 }
 
 .contact-eyebrow {
@@ -410,7 +411,7 @@ a {
 .contact-intro h2 {
   margin: 0;
   font-family: Georgia, serif;
-  font-size: clamp(50px, 6.4vw, 82px);
+  font-size: clamp(44px, 5.3vw, 68px);
   line-height: 0.91;
   letter-spacing: -0.05em;
   font-weight: 400;
@@ -512,15 +513,15 @@ a {
 }
 
 .resume-header {
-  padding-top: 92px;
-  padding-bottom: 82px;
+  padding-top: 64px;
+  padding-bottom: 56px;
 }
 
 .resume-kicker {
   display: flex;
   align-items: center;
   gap: 11px;
-  margin: 0 0 38px;
+  margin: 0 0 28px;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.13em;
@@ -530,7 +531,7 @@ a {
 .resume-header h1 {
   margin: 0;
   font-family: Georgia, serif;
-  font-size: clamp(76px, 10.5vw, 148px);
+  font-size: clamp(68px, 8.5vw, 112px);
   font-weight: 400;
   letter-spacing: -0.075em;
   line-height: 0.79;
@@ -546,14 +547,14 @@ a {
   grid-template-columns: 1.15fr 0.85fr;
   gap: 48px;
   align-items: end;
-  margin: 62px 0 0 33%;
+  margin: 42px 0 0 33%;
 }
 
 .resume-summary > p {
   max-width: 560px;
   margin: 0;
   font-family: Georgia, serif;
-  font-size: 20px;
+  font-size: 17px;
   line-height: 1.5;
 }
 
@@ -561,7 +562,7 @@ a {
   display: flex;
   flex-wrap: wrap;
   gap: 12px 20px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 650;
 }
 
@@ -576,7 +577,7 @@ a {
   display: grid;
   grid-template-columns: 1fr 2fr;
   gap: 30px;
-  padding: 48px 0 76px;
+  padding: 34px 0 48px;
   border-top: 1px solid var(--line);
 }
 
@@ -594,7 +595,7 @@ a {
 .resume-section-heading h2 {
   margin: 0;
   font-family: Georgia, serif;
-  font-size: clamp(30px, 3.6vw, 42px);
+  font-size: clamp(28px, 3.2vw, 38px);
   letter-spacing: -0.045em;
   font-weight: 400;
 }
@@ -607,8 +608,8 @@ a {
   display: grid;
   grid-template-columns: 0.75fr 1.25fr;
   gap: 34px;
-  padding: 0 0 38px;
-  margin: 0 0 34px;
+  padding: 0 0 28px;
+  margin: 0 0 24px;
   border-bottom: 1px solid var(--line);
 }
 
@@ -630,7 +631,7 @@ a {
 
 .experience-meta p {
   margin: 0 0 8px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 650;
 }
 
@@ -650,7 +651,7 @@ a {
 .resume-extras li {
   padding-left: 3px;
   margin-bottom: 10px;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.6;
   color: #55534e;
 }
@@ -678,7 +679,7 @@ a {
 .resume-skill p {
   margin: 0;
   color: #66645e;
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.6;
 }
 
@@ -695,7 +696,7 @@ a {
   gap: 18px;
   padding: 13px 0;
   border-bottom: 1px solid var(--line);
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.4;
 }
 
@@ -730,7 +731,7 @@ a {
 
 .education-list p {
   margin: 0;
-  font-size: 12px;
+  font-size: 14px;
   color: #66645e;
 }
 
@@ -752,8 +753,8 @@ a {
   grid-template-columns: 1fr 1fr;
   gap: 48px;
   border-top: 1px solid var(--line);
-  padding-top: 48px;
-  padding-bottom: 88px;
+  padding-top: 36px;
+  padding-bottom: 58px;
 }
 
 .resume-extras article > p {
@@ -767,7 +768,7 @@ a {
 .resume-extras h2 {
   margin: 0 0 22px;
   font-family: Georgia, serif;
-  font-size: 27px;
+  font-size: 24px;
   letter-spacing: -0.04em;
   font-weight: 400;
 }
@@ -792,7 +793,7 @@ a {
 }
 
 .case-header {
-  padding: 90px 0 64px;
+  padding: 64px 0 48px;
   position: relative;
 }
 
@@ -806,7 +807,7 @@ a {
 .case-header h1 {
   margin: 0;
   font-family: Georgia, serif;
-  font-size: clamp(72px, 10vw, 148px);
+  font-size: clamp(64px, 8vw, 112px);
   line-height: 0.82;
   letter-spacing: -0.07em;
   font-weight: 400;
@@ -814,9 +815,9 @@ a {
 
 .case-summary {
   max-width: 520px;
-  margin: 46px 0 56px 33%;
+  margin: 34px 0 40px 33%;
   font-family: Georgia, serif;
-  font-size: 20px;
+  font-size: 18px;
   line-height: 1.45;
 }
 
@@ -838,16 +839,16 @@ a {
 
 .case-facts p {
   margin: 8px 0 0;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .case-visual {
-  height: 680px;
+  height: 520px;
   display: grid;
   place-items: center;
   background: #e5a183;
   border-radius: 2px;
-  margin-bottom: 120px;
+  margin-bottom: 80px;
 }
 
 .case-visual.preview-field-notes {
@@ -867,8 +868,8 @@ a {
 .case-story {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 48px;
-  margin-bottom: 130px;
+  gap: 36px;
+  margin-bottom: 80px;
 }
 
 .case-story > div {
@@ -903,8 +904,8 @@ a {
   }
 
   .hero {
-    min-height: 580px;
-    padding-top: 58px;
+    min-height: 500px;
+    padding-top: 48px;
   }
 
   .hero h1 {
@@ -931,7 +932,7 @@ a {
   }
 
   .project-preview {
-    height: 430px;
+    height: 360px;
   }
 
   .about {
@@ -980,7 +981,7 @@ a {
   }
 
   .hero {
-    min-height: 520px;
+    min-height: 480px;
   }
 
   .hero-kicker {
@@ -988,12 +989,12 @@ a {
   }
 
   .hero h1 {
-    font-size: 52px;
+    font-size: 46px;
   }
 
   .hero-bottom p {
     max-width: 220px;
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .circle-link {
@@ -1002,11 +1003,11 @@ a {
   }
 
   .work {
-    padding-bottom: 80px;
+    padding-bottom: 60px;
   }
 
   .project-preview {
-    height: 300px;
+    height: 260px;
   }
 
   .preview-frame {
@@ -1022,11 +1023,11 @@ a {
   }
 
   .about {
-    min-height: 460px;
+    min-height: 380px;
   }
 
   .about-copy h2 {
-    font-size: 46px;
+    font-size: 42px;
   }
 
   .contact-panel {
@@ -1036,7 +1037,7 @@ a {
   }
 
   .contact-intro h2 {
-    font-size: clamp(48px, 11vw, 66px);
+    font-size: clamp(42px, 10vw, 58px);
   }
 
   .contact-note {
@@ -1049,7 +1050,7 @@ a {
   }
 
   .resume-header h1 {
-    font-size: clamp(62px, 14vw, 82px);
+    font-size: clamp(54px, 12vw, 72px);
   }
 
   .resume-summary {
@@ -1057,7 +1058,7 @@ a {
   }
 
   .resume-summary > p {
-    font-size: 17px;
+    font-size: 16px;
   }
 
   .resume-links {
@@ -1065,11 +1066,11 @@ a {
   }
 
   .resume-section {
-    padding: 34px 0 50px;
+    padding: 28px 0 40px;
   }
 
   .resume-section-heading h2 {
-    font-size: 32px;
+    font-size: 30px;
   }
 
   .resume-skills {
@@ -1079,7 +1080,7 @@ a {
 
   .certification-list li {
     gap: 12px;
-    font-size: 12px;
+    font-size: 14px;
   }
 
   .education-list article {
