@@ -56,7 +56,7 @@ a {
   display: flex;
   align-items: center;
   gap: 38px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 650;
 }
 
@@ -110,7 +110,7 @@ a {
   margin: auto 0 58px;
   max-width: 1120px;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(72px, 8.2vw, 132px);
+  font-size: clamp(68px, 7.6vw, 118px);
   line-height: 0.83;
   letter-spacing: -0.07em;
   font-weight: 400;
@@ -274,7 +274,7 @@ a {
 .preview-content strong {
   margin-top: 12px;
   font-family: Georgia, serif;
-  font-size: 24px;
+  font-size: 22px;
   font-weight: 400;
 }
 
@@ -322,7 +322,7 @@ a {
 .project-meta h2 {
   margin: 0;
   font-family: Georgia, serif;
-  font-size: 28px;
+  font-size: 26px;
   font-weight: 400;
   letter-spacing: -0.03em;
 }
@@ -359,7 +359,7 @@ a {
 .about-copy h2 {
   margin: 0 0 42px;
   font-family: Georgia, serif;
-  font-size: clamp(52px, 6vw, 86px);
+  font-size: clamp(48px, 5.5vw, 76px);
   line-height: 0.95;
   letter-spacing: -0.055em;
   font-weight: 400;
@@ -378,7 +378,7 @@ a {
   align-items: center;
   border-bottom: 1px solid var(--ink);
   padding-bottom: 5px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
 }
 
@@ -410,7 +410,7 @@ a {
 .contact-intro h2 {
   margin: 0;
   font-family: Georgia, serif;
-  font-size: clamp(56px, 7vw, 94px);
+  font-size: clamp(50px, 6.4vw, 82px);
   line-height: 0.91;
   letter-spacing: -0.05em;
   font-weight: 400;
@@ -459,7 +459,7 @@ a {
   flex-direction: column;
   gap: 10px;
   overflow-wrap: anywhere;
-  font-size: clamp(14px, 1.5vw, 19px);
+  font-size: clamp(15px, 1.6vw, 20px);
   font-weight: 650;
 }
 
@@ -483,7 +483,7 @@ a {
   gap: 8px;
   padding: 0 16px;
   border: 1px solid var(--line);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 650;
   transition: color 180ms ease, background 180ms ease;
 }
@@ -530,7 +530,7 @@ a {
 .resume-header h1 {
   margin: 0;
   font-family: Georgia, serif;
-  font-size: clamp(86px, 12vw, 168px);
+  font-size: clamp(76px, 10.5vw, 148px);
   font-weight: 400;
   letter-spacing: -0.075em;
   line-height: 0.79;
@@ -561,7 +561,7 @@ a {
   display: flex;
   flex-wrap: wrap;
   gap: 12px 20px;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 650;
 }
 
@@ -594,7 +594,7 @@ a {
 .resume-section-heading h2 {
   margin: 0;
   font-family: Georgia, serif;
-  font-size: clamp(32px, 4vw, 48px);
+  font-size: clamp(30px, 3.6vw, 42px);
   letter-spacing: -0.045em;
   font-weight: 400;
 }
@@ -767,7 +767,7 @@ a {
 .resume-extras h2 {
   margin: 0 0 22px;
   font-family: Georgia, serif;
-  font-size: 30px;
+  font-size: 27px;
   letter-spacing: -0.04em;
   font-weight: 400;
 }
@@ -778,12 +778,12 @@ a {
   align-items: center;
   justify-content: space-between;
   border-top: 1px solid var(--line);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 650;
 }
 
 .back-link {
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
 }
 
@@ -806,7 +806,7 @@ a {
 .case-header h1 {
   margin: 0;
   font-family: Georgia, serif;
-  font-size: clamp(82px, 11vw, 168px);
+  font-size: clamp(72px, 10vw, 148px);
   line-height: 0.82;
   letter-spacing: -0.07em;
   font-weight: 400;
@@ -816,7 +816,7 @@ a {
   max-width: 520px;
   margin: 46px 0 56px 33%;
   font-family: Georgia, serif;
-  font-size: 22px;
+  font-size: 20px;
   line-height: 1.45;
 }
 
@@ -879,41 +879,10 @@ a {
 .case-story h2 {
   margin: 38px 0 0;
   font-family: Georgia, serif;
-  font-size: 27px;
+  font-size: 24px;
   line-height: 1.25;
   letter-spacing: -0.02em;
   font-weight: 400;
-}
-
-.next-project {
-  min-height: 180px;
-  border-top: 1px solid var(--line);
-  display: grid;
-  grid-template-columns: 1fr 2fr 40px;
-  align-items: center;
-}
-
-.next-project span {
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-}
-
-.next-project strong {
-  font-family: Georgia, serif;
-  font-size: 62px;
-  font-weight: 400;
-  letter-spacing: -0.04em;
-}
-
-.next-project b {
-  font-size: 28px;
-  font-weight: 400;
-  transition: transform 180ms ease;
-}
-
-.next-project:hover b {
-  transform: translateX(8px);
 }
 
 @media (max-width: 900px) {
@@ -939,7 +908,7 @@ a {
   }
 
   .hero h1 {
-    font-size: clamp(56px, 15vw, 92px);
+    font-size: clamp(52px, 14vw, 84px);
     margin-bottom: 42px;
   }
 
@@ -1003,13 +972,6 @@ a {
     grid-template-columns: 1fr;
   }
 
-  .next-project {
-    grid-template-columns: 1fr 40px;
-  }
-
-  .next-project span {
-    display: none;
-  }
 }
 
 @media (max-width: 600px) {
@@ -1026,7 +988,7 @@ a {
   }
 
   .hero h1 {
-    font-size: 56px;
+    font-size: 52px;
   }
 
   .hero-bottom p {
@@ -1064,7 +1026,7 @@ a {
   }
 
   .about-copy h2 {
-    font-size: 50px;
+    font-size: 46px;
   }
 
   .contact-panel {
@@ -1074,7 +1036,7 @@ a {
   }
 
   .contact-intro h2 {
-    font-size: clamp(54px, 12vw, 76px);
+    font-size: clamp(48px, 11vw, 66px);
   }
 
   .contact-note {
@@ -1087,7 +1049,7 @@ a {
   }
 
   .resume-header h1 {
-    font-size: clamp(68px, 16vw, 92px);
+    font-size: clamp(62px, 14vw, 82px);
   }
 
   .resume-summary {
@@ -1107,7 +1069,7 @@ a {
   }
 
   .resume-section-heading h2 {
-    font-size: 36px;
+    font-size: 32px;
   }
 
   .resume-skills {
@@ -1145,7 +1107,7 @@ a {
   }
 
   .case-header h1 {
-    font-size: 72px;
+    font-size: 64px;
   }
 
   .case-summary {
@@ -1175,7 +1137,4 @@ a {
     margin-bottom: 80px;
   }
 
-  .next-project strong {
-    font-size: 40px;
-  }
 }

@@ -16,9 +16,6 @@ export default async function ProjectPage({
 
   if (!project) notFound();
 
-  const currentIndex = projects.findIndex((item) => item.slug === slug);
-  const nextProject = projects[(currentIndex + 1) % projects.length];
-
   return (
     <main className="detail-page">
       <nav className="nav shell" aria-label="Main navigation">
@@ -88,11 +85,6 @@ export default async function ProjectPage({
         </section>
       </article>
 
-      <Link className="next-project shell" href={`/projects/${nextProject.slug}`}>
-        <span>Next project</span>
-        <strong>{nextProject.title}</strong>
-        <b>→</b>
-      </Link>
     </main>
   );
 }
